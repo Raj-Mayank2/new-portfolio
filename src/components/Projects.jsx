@@ -7,7 +7,7 @@ import project5 from "../assets/project5.png"
 import project6 from "../assets/project6.png"
 import project7 from "../assets/project7.png"
 import project8 from "../assets/project8.png"
-import project8 from "../assets/project9.png"
+import project9 from "../assets/project9.png"
 const Projects = ({ isDarkMode }) => {
   const textClasses = isDarkMode ? "text-white" : "text-gray-900"
   const mutedTextClasses = isDarkMode ? "text-gray-300" : "text-gray-600"
