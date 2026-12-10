@@ -31,16 +31,7 @@ const Projects = ({ isDarkMode }) => {
     },
     {
       title: "JOB Check",
-      description: "JobCheck is a Chrome extension that analyzes a LinkedIn job posting against your resume and generates a concise match report.
-It helps you quickly understand:
-🎯 Overall job match score
-🛠️ Matching skills
-❌ Missing skills
-⚠️ Partial skill matches
-💼 Experience match
-📋 Job requirements
-✏️ Resume improvement actions
-🟢 Whether the role is worth applying to",
+      description: "JobCheck is a Chrome extension that analyzes a LinkedIn job posting against your resume and generates a concise match report.",
       tech: ["React", "Uvicorn", "MongoDB", "Gemini","Langchain","Chrome extension","PyPdf","FastAPI","MCP"],
       color: "from-purple-400 to-pink-400",
       image: project9,
