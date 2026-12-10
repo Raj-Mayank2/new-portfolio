@@ -19,7 +19,7 @@ const Skills = ({ isDarkMode }) => {
       category: "Frontend",
       description: "Building dynamic UIs with hooks, context, and modern patterns",
       experience: "2+ years",
-      projects: 15
+      projects: 5
     },
     {
       name: "JavaScript",
@@ -28,7 +28,7 @@ const Skills = ({ isDarkMode }) => {
       category: "Language",
       description: "ES6+, async/await, functional programming, and modern JS",
       experience: "1+ years",
-      projects: 10
+      projects: 4
     },
     {
       name: "Node.js",
@@ -37,7 +37,7 @@ const Skills = ({ isDarkMode }) => {
       category: "Backend",
       description: "RESTful APIs, Express.js, and server-side development",
       experience: "2+ years",
-      projects: 10
+      projects: 3
     },
     {
       name: "TypeScript",
@@ -47,6 +47,15 @@ const Skills = ({ isDarkMode }) => {
       description: "Type-safe development with advanced TypeScript features",
       experience: "1+ years",
       projects: 5
+    },
+     {
+      name: "FastAPI",
+      level: 85,
+      icon: "🟢",
+      category: "Backend",
+      description: "RESTful APIs, and server-side development",
+      experience: "2+ years",
+      projects: 3
     },
     {
       name: "Python",
@@ -64,7 +73,7 @@ const Skills = ({ isDarkMode }) => {
       category: "Frontend",
       description: "Full-stack React framework with SSR and API routes",
       experience: "1+ years",
-      projects: 12
+      projects: 2
     },
     {
       name: "UI/UX Design",
@@ -73,7 +82,7 @@ const Skills = ({ isDarkMode }) => {
       category: "Design",
       description: "Figma, user research, prototyping, and design systems",
       experience: "2+ years",
-      projects: 30
+      projects: 2
     },
     {
       name: "MongoDB",
@@ -82,7 +91,7 @@ const Skills = ({ isDarkMode }) => {
       category: "Database",
       description: "NoSQL database design, aggregation, and optimization",
       experience: "1+ years",
-      projects: 16
+      projects: 2
     },
     {
       name: "AWS",
@@ -91,7 +100,7 @@ const Skills = ({ isDarkMode }) => {
       category: "Cloud",
       description: "EC2, S3, Lambda, and cloud infrastructure management",
       experience: "1+ years",
-      projects: 10
+      projects: 2
     },
     {
       name: "Git",
@@ -100,7 +109,7 @@ const Skills = ({ isDarkMode }) => {
       category: "Tools",
       description: "Version control, branching strategies, and collaboration",
       experience: "2+ years",
-      projects: 50
+      projects: 5
     }
   ]
 
