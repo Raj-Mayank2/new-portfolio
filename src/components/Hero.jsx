@@ -65,7 +65,7 @@ const Hero = ({ isDarkMode }) => {
 
           {/* Subtitle */}
           <p className={`text-lg sm:text-xl md:text-2xl ${mutedTextClasses} mb-8 leading-relaxed`}>
-            Full Stack Developer & ML Enthusiast 
+            Full Stack Developer & AI Engineer
           </p>
         </div>
 
