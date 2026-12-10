@@ -7,6 +7,7 @@ import project5 from "../assets/project5.png"
 import project6 from "../assets/project6.png"
 import project7 from "../assets/project7.png"
 import project8 from "../assets/project8.png"
+import project8 from "../assets/project9.png"
 const Projects = ({ isDarkMode }) => {
   const textClasses = isDarkMode ? "text-white" : "text-gray-900"
   const mutedTextClasses = isDarkMode ? "text-gray-300" : "text-gray-600"
@@ -27,6 +28,28 @@ const Projects = ({ isDarkMode }) => {
       year: "2024",
       team: "Solo Project",
       features: ["Payment Integration", "Bg-removal", "AI integration"]
+    },
+    {
+      title: "JOB Check",
+      description: "JobCheck is a Chrome extension that analyzes a LinkedIn job posting against your resume and generates a concise match report.
+It helps you quickly understand:
+🎯 Overall job match score
+🛠️ Matching skills
+❌ Missing skills
+⚠️ Partial skill matches
+💼 Experience match
+📋 Job requirements
+✏️ Resume improvement actions
+🟢 Whether the role is worth applying to",
+      tech: ["React", "Uvicorn", "MongoDB", "Gemini","Langchain","Chrome extension","PyPdf","FastAPI","MCP"],
+      color: "from-purple-400 to-pink-400",
+      image: project9,
+      github: "https://github.com/Raj-Mayank2/JobCheck",
+      live: "https://github.com/Raj-Mayank2/JobCheck",
+      status: "Completed",
+      year: "2026",
+      team: "Solo Project",
+      features: ["FastAPI", "Langchain", "AI integration"]
     },
     {
   title: "Dragon Ball API Platform",
